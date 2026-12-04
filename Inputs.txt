@@ -1,0 +1,74 @@
+Veg Biryani:
+Ingredients: basmati rice, carrot, beans, peas, onion, mint leaves, coriander leaves, biryani masala
+Cuisine: Indian
+Dietary Preference: Vegetarian
+
+Paneer Butter Masala:
+Ingredients: paneer, onion, tomato, butter, cream, ginger garlic paste, kasuri methi
+Cuisine: Indian
+Dietary Preference: Vegetarian
+
+Egg Biryani:
+Ingredients: eggs, basmati rice, onion, tomato, curd, mint leaves, coriander leaves, biryani masala
+Cuisine: Indian
+Dietary Preference: Non-Vegetarian
+
+Kaju Barfi:
+Ingredients: cashews, sugar, cardamom powder, ghee
+Cuisine: Indian
+Dietary Preference: Vegetarian
+
+Margherita Pizza:
+Ingredients: pizza base, mozzarella cheese, tomato sauce, basil leaves, olive oil
+Cuisine: Italian
+Dietary Preference: Vegetarian
+
+Red Sauce Pasta:
+Ingredients: pasta, tomato, garlic, olive oil, basil, oregano, cheese
+Cuisine: Italian
+Dietary Preference: Vegetarian
+
+White Sauce Pasta:
+Ingredients: pasta, milk, butter, cheese, garlic, oregano, black pepper
+Cuisine: Italian
+Dietary Preference: Vegetarian
+
+Mushroom Risotto
+Ingredients: arborio rice, mushroom, butter, parmesan cheese, garlic, vegetable broth
+Cuisine: Italian
+Dietary Preference: Vegetarian
+
+Veg Noodles:
+Ingredients: noodles, cabbage, carrot, capsicum, spring onion, garlic, soy sauce
+Cuisine: Chinese
+Dietary Preference: Vegetarian
+
+Veg Fried Rice:
+Ingredients: rice, carrot, beans, peas, spring onion, garlic, soy sauce
+Cuisine: Chinese
+Dietary Preference: Vegetarian
+
+Paneer Manchurian:
+Ingredients: paneer, onion, capsicum, garlic, ginger, soy sauce, chili sauce, corn flour
+Cuisine: Chinese
+Dietary Preference: Vegetarian
+
+Egg Fried Rice:
+Ingredients: chicken, garlic, ginger, soy sauce, chili sauce, corn flour, spring onion
+Cuisine: Chinese
+Dietary Preference: Non-Vegetarian
+
+Veg Tacos:
+Ingredients: tortilla, beans, lettuce, tomato, onion, cheese, salsa
+Cuisine: Mexican
+Dietary Preference: Vegetarian
+
+Veg Burrito:
+Ingredients: tortilla, rice, beans, corn, lettuce, tomato, cheese, salsa
+Cuisine: Mexican
+Dietary Preference: Vegetarian
+
+Veg Quesadilla:
+Ingredients: tortilla, cheese, capsicum, onion, corn, jalapenos
+Cuisine: Mexican
+Dietary Preference: Vegetarian
