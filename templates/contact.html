@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact - SmartChef AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='contact.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🍳 SmartChef AI</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+
+        <h1>Contact Us</h1>
+
+        <p class="subtitle">
+            Have questions, suggestions, or feedback? We'd love to hear from you!
+        </p>
+
+        <form action="/contact" method="POST">
+
+            <label>Full Name</label>
+            <input type="text" name="fullname" placeholder="Enter your name">
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Enter your email">
+
+            <label>Subject</label>
+            <input type="text" name="subject" placeholder="Enter subject">
+
+            <label>Message</label>
+            <textarea
+                name="message"
+                rows="6"
+                placeholder="Type your message here..."></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SmartChef AI | Powered by Google Gemini</p>
+    </footer>
+
+</body>
+</html>

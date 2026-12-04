@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartChef AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🍳 SmartChef AI</div>
+
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('history') }}">About</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>🍳 SmartChef AI</h1>
+
+        <p>Your AI-Powered Recipe Generator</p>
+
+        <form action="{{ url_for('result') }}" method="POST">
+
+            <label for="ingredients">Ingredients:</label>
+            <textarea id="ingredients"
+                      name="ingredients"
+                      rows="4"
+                      placeholder="e.g., rice, tomato, onion"
+                      required></textarea>
+
+            <label for="cuisine">Cuisine:</label>
+            <select id="cuisine" name="cuisine" required>
+                <option value="">Select Any Cuisine</option>
+                <option value="Indian">Indian</option>
+                <option value="Italian">Italian</option>
+                <option value="Chinese">Chinese</option>
+                <option value="Mexican">Mexican</option>
+            </select>
+
+            <label for="diet">Dietary Preference:</label>
+            <select id="diet" name="diet" required>
+                <option value="">Select Any Diet</option>
+                <option value="Vegetarian">Vegetarian</option>
+                <option value="Non-Vegetarian">Non-Vegetarian</option>
+                <option value="Vegan">Vegan</option>
+            </select>
+
+            <button type="submit">Generate Recipe</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SmartChef AI | Powered by Google Gemini</p>
+    </footer>
+
+</body>
+</html>

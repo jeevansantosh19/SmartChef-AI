@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Result - SmartChef AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🍳 SmartChef AI</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="result-container">
+
+        <div class="recipe-card">
+
+            <h1>🍽️ Your AI Recipe</h1>
+
+            <div class="recipe-output">
+                {{ recipe|safe }}
+            </div>
+
+            <div class="button-container">
+                <a href="/" class="btn">
+                    Generate Another Recipe
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SmartChef AI | Powered by Google Gemini</p>
+    </footer>
+
+</body>
+</html>
